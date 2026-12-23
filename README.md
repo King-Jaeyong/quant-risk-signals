@@ -29,3 +29,7 @@ The one-day CN and five-day US labels identify the configurations.
 The fixture is synthetic. Release checks cover execution, input handling and
 look-ahead regression. No historical market data or holdout performance is
 included. Diagnostic only · not a forecast · not an official rating.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
